@@ -156,6 +156,14 @@ struct Field: View {
     let label: String
     @Binding var text: String
     var bg: Color = .clear
+
+    // 允许 Field("标签", text: ...) 这种无 label: 标签的调用写法
+    init(_ label: String, text: Binding<String>, bg: Color = .clear) {
+        self.label = label
+        self._text = text
+        self.bg = bg
+    }
+
     var body: some View {
         TextField(label, text: $text)
             .font(.system(size: 10))
