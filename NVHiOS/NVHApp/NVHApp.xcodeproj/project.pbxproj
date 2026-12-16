@@ -1,0 +1,298 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		99608EB51CF87646C8C3FD3A /* NVHApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1333E307743C61A7B9D2A1 /* NVHApp.swift */; };
+		F3879805BF8D5B8148B71B4D /* AudioLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = F14C96BED1B8DC0BCCE6A3EC /* AudioLoader.swift */; };
+		1FFEA13BC9B72EFB5131598A /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D380E8AF435AC624854DCAFA /* AudioPlayer.swift */; };
+		12ADF5D5F6CF07946DB48645 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 534347C5DEA9BAFA8BFD7C4C /* ContentView.swift */; };
+		CD95B43D0A2EE4AA05276891 /* ControlPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E665BA667D0323D1618EC3B /* ControlPanel.swift */; };
+		FBDF762AA245EA139B0CB3F5 /* FFTPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6FB5A3209EC0D553BB9D349 /* FFTPlan.swift */; };
+		377758637FB7A1AF60BCCEDB /* NVHColormap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2285A3A28EAF4FC2C5E64323 /* NVHColormap.swift */; };
+		93161710091E20AAC853689B /* NVHEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F3D8E55A1467732133A1808 /* NVHEngine.swift */; };
+		E66E4859A21809A912F4A684 /* NVHViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 272D0EA78ED8EC7B96A53338 /* NVHViewModel.swift */; };
+		DB3C745CC5D40C5F3EC5C6D7 /* SpectrogramAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A442185D8226BBF43B986E57 /* SpectrogramAnalyzer.swift */; };
+		7565E16FB6CF128FE8223592 /* SpectrogramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AC94BBE4B6471EDEF1956F /* SpectrogramView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8A1333E307743C61A7B9D2A1 /* NVHApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NVHApp.swift; path = NVHApp.swift; sourceTree = "<group>"; };
+		F14C96BED1B8DC0BCCE6A3EC /* AudioLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioLoader.swift; path = ../Sources/NVHCore/AudioLoader.swift; sourceTree = "<group>"; };
+		D380E8AF435AC624854DCAFA /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AudioPlayer.swift; path = ../Sources/NVHCore/AudioPlayer.swift; sourceTree = "<group>"; };
+		534347C5DEA9BAFA8BFD7C4C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = ../Sources/NVHCore/ContentView.swift; sourceTree = "<group>"; };
+		3E665BA667D0323D1618EC3B /* ControlPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ControlPanel.swift; path = ../Sources/NVHCore/ControlPanel.swift; sourceTree = "<group>"; };
+		E6FB5A3209EC0D553BB9D349 /* FFTPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FFTPlan.swift; path = ../Sources/NVHCore/FFTPlan.swift; sourceTree = "<group>"; };
+		2285A3A28EAF4FC2C5E64323 /* NVHColormap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NVHColormap.swift; path = ../Sources/NVHCore/NVHColormap.swift; sourceTree = "<group>"; };
+		4F3D8E55A1467732133A1808 /* NVHEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NVHEngine.swift; path = ../Sources/NVHCore/NVHEngine.swift; sourceTree = "<group>"; };
+		272D0EA78ED8EC7B96A53338 /* NVHViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = NVHViewModel.swift; path = ../Sources/NVHCore/NVHViewModel.swift; sourceTree = "<group>"; };
+		A442185D8226BBF43B986E57 /* SpectrogramAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SpectrogramAnalyzer.swift; path = ../Sources/NVHCore/SpectrogramAnalyzer.swift; sourceTree = "<group>"; };
+		F3AC94BBE4B6471EDEF1956F /* SpectrogramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SpectrogramView.swift; path = ../Sources/NVHCore/SpectrogramView.swift; sourceTree = "<group>"; };
+		2678F494CC29BA8E2F0C4643 /* NVHApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NVHApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D95B648EFA5C30BD8522A85 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F934526EF563BE6599862924 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A85897F1A32FE9B91C081CD = {
+			isa = PBXGroup;
+			children = (
+				3DFE442710E429386E53D077 /* NVHApp */,
+				E39D4261E54229BFA61CEA25 /* NVHCore */,
+				B88D7E26791946AEFDCC8BB7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B88D7E26791946AEFDCC8BB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2678F494CC29BA8E2F0C4643 /* NVHApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3DFE442710E429386E53D077 /* NVHApp */ = {
+			isa = PBXGroup;
+			children = (
+				8A1333E307743C61A7B9D2A1 /* NVHApp.swift */,
+				7D95B648EFA5C30BD8522A85 /* Info.plist */,
+			);
+			path = NVHApp;
+			sourceTree = "<group>";
+		};
+		E39D4261E54229BFA61CEA25 /* NVHCore */ = {
+			isa = PBXGroup;
+			children = (
+				F14C96BED1B8DC0BCCE6A3EC /* AudioLoader.swift */,
+				D380E8AF435AC624854DCAFA /* AudioPlayer.swift */,
+				534347C5DEA9BAFA8BFD7C4C /* ContentView.swift */,
+				3E665BA667D0323D1618EC3B /* ControlPanel.swift */,
+				E6FB5A3209EC0D553BB9D349 /* FFTPlan.swift */,
+				2285A3A28EAF4FC2C5E64323 /* NVHColormap.swift */,
+				4F3D8E55A1467732133A1808 /* NVHEngine.swift */,
+				272D0EA78ED8EC7B96A53338 /* NVHViewModel.swift */,
+				A442185D8226BBF43B986E57 /* SpectrogramAnalyzer.swift */,
+				F3AC94BBE4B6471EDEF1956F /* SpectrogramView.swift */,
+			);
+			path = ../Sources/NVHCore;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		147982BEBBBCF1EA792C8730 /* NVHApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4977ED30DDFEF48DA821F2BF /* Build configuration list for PBXNativeTarget "NVHApp" */;
+			buildPhases = (
+				CEDD199097EDA24133A42B0E /* Sources */,
+				F934526EF563BE6599862924 /* Frameworks */,
+				7681EEF12B1E8BC06A710327 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NVHApp;
+			productName = NVHApp;
+			productReference = 2678F494CC29BA8E2F0C4643 /* NVHApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1781F676DEDF5767F3243DB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					147982BEBBBCF1EA792C8730 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 9B7A4A2B574091F58331C211 /* Build configuration list for PBXProject "NVHApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0A85897F1A32FE9B91C081CD;
+			productRefGroup = B88D7E26791946AEFDCC8BB7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				147982BEBBBCF1EA792C8730 /* NVHApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7681EEF12B1E8BC06A710327 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CEDD199097EDA24133A42B0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99608EB51CF87646C8C3FD3A /* NVHApp.swift in Sources */,
+				F3879805BF8D5B8148B71B4D /* AudioLoader.swift in Sources */,
+				1FFEA13BC9B72EFB5131598A /* AudioPlayer.swift in Sources */,
+				12ADF5D5F6CF07946DB48645 /* ContentView.swift in Sources */,
+				CD95B43D0A2EE4AA05276891 /* ControlPanel.swift in Sources */,
+				FBDF762AA245EA139B0CB3F5 /* FFTPlan.swift in Sources */,
+				377758637FB7A1AF60BCCEDB /* NVHColormap.swift in Sources */,
+				93161710091E20AAC853689B /* NVHEngine.swift in Sources */,
+				E66E4859A21809A912F4A684 /* NVHViewModel.swift in Sources */,
+				DB3C745CC5D40C5F3EC5C6D7 /* SpectrogramAnalyzer.swift in Sources */,
+				7565E16FB6CF128FE8223592 /* SpectrogramView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		720053A8D23AE1812A418094 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		935AC6FFCB996012ECD3A455 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0BC8751CC57A03C5424600DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGNING_ALLOWED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NVHApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.nvhanalysis.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		74F4CC2C8BA05C896CF94302 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGNING_ALLOWED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NVHApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.nvhanalysis.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9B7A4A2B574091F58331C211 /* Build configuration list for PBXProject "NVHApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				720053A8D23AE1812A418094 /* Debug */,
+				935AC6FFCB996012ECD3A455 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4977ED30DDFEF48DA821F2BF /* Build configuration list for PBXNativeTarget "NVHApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0BC8751CC57A03C5424600DA /* Debug */,
+				74F4CC2C8BA05C896CF94302 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1781F676DEDF5767F3243DB0 /* Project object */;
+}
