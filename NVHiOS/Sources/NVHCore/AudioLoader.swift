@@ -53,9 +53,8 @@ public enum AudioLoader {
 
         guard let describedFmt = track.formatDescriptions.first else { throw LoadError.badSampleRate }
         let cmDesc = describedFmt as! CMAudioFormatDescription
-        guard let avFormat = AVAudioFormat(cmAudioFormatDescription: cmDesc) else {
-            throw LoadError.badSampleRate
-        }
+        // iOS SDK 中该初始化器返回非 Optional（macOS SDK 为 Optional），故不能用 guard let
+        let avFormat = AVAudioFormat(cmAudioFormatDescription: cmDesc)
         let fs = Int(avFormat.sampleRate)
         guard fs > 0 else { throw LoadError.badSampleRate }
         let channels = max(1, Int(avFormat.channelCount))
