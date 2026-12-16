@@ -1,0 +1,58 @@
+name: NVH iOS build
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: macos-14
+    defaults:
+      run:
+        working-directory: NVHiOS
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swift version
+        run: swift --version
+      - name: Run unit tests
+        run: swift test -v 2>&1 | tee swift-test.log
+      - name: Upload log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: swift-test-log
+          path: NVHiOS/swift-test.log
+
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app || true
+          xcodebuild -version
+      - name: Build unsigned app
+        run: |
+          xcodebuild \
+            -project NVHiOS/NVHApp/NVHApp.xcodeproj \
+            -scheme NVHApp \
+            -configuration Release \
+            -sdk iphoneos \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            -derivedDataPath NVHiOS/build \
+            clean build
+      - name: Pack IPA
+        run: |
+          mkdir -p Payload
+          cp -R NVHiOS/build/Build/Products/Release-iphoneos/NVHApp.app Payload/
+          zip -qry NVHApp-unsigned.ipa Payload
+          ls -lh NVHApp-unsigned.ipa
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: NVHApp-unsigned
+          path: NVHApp-unsigned.ipa
+          retention-days: 30
