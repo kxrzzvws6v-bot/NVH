@@ -199,14 +199,21 @@ struct TimeAxis: View {
     var body: some View {
         GeometryReader { geo in
             ForEach(0...5, id: \.self) { i in
-                let r = CGFloat(i) / 5
-                let t = (Float(vm.yMin) ?? 0) + r * ((Float(vm.yMax) ?? 20) - (Float(vm.yMin) ?? 0))
-                Text(fmt(t, 1))
-                    .font(.system(size: 8))
-                    .foregroundColor(.white)
-                    .position(x: 16, y: geo.size.height - r * geo.size.height - 6)
+                timeTick(i, height: geo.size.height)
             }
         }
+    }
+
+    // 拆出独立函数，避免编译器在 ForEach 闭包内对复杂表达式类型检查超时
+    private func timeTick(_ i: Int, height: CGFloat) -> some View {
+        let yMin = Float(vm.yMin) ?? 0
+        let yMax = Float(vm.yMax) ?? 20
+        let t = yMin + Float(i) / 5 * (yMax - yMin)
+        let r = CGFloat(i) / 5
+        return Text(fmt(t, 1))
+            .font(.system(size: 8))
+            .foregroundColor(.white)
+            .position(x: 16, y: height - r * height - 6)
     }
 }
 
@@ -215,15 +222,21 @@ struct FreqAxis: View {
     var body: some View {
         GeometryReader { geo in
             ForEach(0...8, id: \.self) { i in
-                let r = CGFloat(i) / 8
-                let f = (Float(vm.xMin) ?? 0) + r * ((Float(vm.xMax) ?? 4000) - (Float(vm.xMin) ?? 0))
-                let label = f >= 1000 ? "\(fmt(f / 1000, 1))k" : "\(Int(f))"
-                Text(label)
-                    .font(.system(size: 8))
-                    .foregroundColor(.white)
-                    .position(x: r * geo.size.width, y: 10)
+                freqTick(i, width: geo.size.width)
             }
         }
+    }
+
+    private func freqTick(_ i: Int, width: CGFloat) -> some View {
+        let xMin = Float(vm.xMin) ?? 0
+        let xMax = Float(vm.xMax) ?? 4000
+        let f = xMin + Float(i) / 8 * (xMax - xMin)
+        let label = f >= 1000 ? "\(fmt(f / 1000, 1))k" : "\(Int(f))"
+        let r = CGFloat(i) / 8
+        return Text(label)
+            .font(.system(size: 8))
+            .foregroundColor(.white)
+            .position(x: r * width, y: 10)
     }
 }
 
