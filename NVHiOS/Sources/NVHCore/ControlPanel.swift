@@ -178,6 +178,14 @@ struct AxisRow: View {
     let label: String
     @Binding var min: String
     @Binding var max: String
+
+    // 允许 AxisRow("标签", min:..., max:...) 这种无 label: 标签的调用写法
+    init(_ label: String, min: Binding<String>, max: Binding<String>) {
+        self.label = label
+        self._min = min
+        self._max = max
+    }
+
     var body: some View {
         HStack(spacing: 2) {
             Text(label).font(.system(size: 8)).frame(width: 26, alignment: .leading)
@@ -191,6 +199,14 @@ struct ResultCell: View {
     let label: String
     let value: String
     var bg: Color = .clear
+
+    // 允许 ResultCell("标签", "值", bg:...) 这种无 label:/value: 标签的调用写法
+    init(_ label: String, _ value: String, bg: Color = .clear) {
+        self.label = label
+        self.value = value
+        self.bg = bg
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 1) {
             Text(label).font(.system(size: 7)).foregroundColor(.gray)
